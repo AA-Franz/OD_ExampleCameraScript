@@ -1,0 +1,13 @@
+{
+    "name": "anotheraxiom.example",
+    "displayName": "Example",
+    "version": "0.0.1",
+    "description": "Demonstration of the package format for spectaor camera scripts in Orion Drift",
+    "main": "main.luau",
+    "keywords": [
+        "example",
+        "testing"
+    ],
+    "author": "Another Axiom",
+    "defaultKeybind": ""
+}
