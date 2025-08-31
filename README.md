@@ -1,5 +1,5 @@
 # Example Camera Script
 
-Anything inside the `.vscode/` folder will not be downloaded by clients
+The `.vscode/` folder will not be downloaded by clients if it exists.
 
-Fill out the details in the package.json folder for them to be visible in game.
+Fill out the details in the `package.json` file for them to be visible in game.
