@@ -8,3 +8,4 @@ Fill out the details in the `package.json` file for them to be visible in game.
 
 - The `package.json` must be at the top level of the folder.
 - The registry uses the contents of the `main` branch.
+- The repository must be public.
