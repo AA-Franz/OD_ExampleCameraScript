@@ -1,37 +1,26 @@
 {
 	"luau-lsp.types.definitionFiles": [
-		"C:/Program Files/Oculus/Software/Software/another-axiom-a2-cqxlff/A2/Content/Scripts/Cameras/Behaviors/types/basic.d.lua",
-		"C:/Program Files/Oculus/Software/Software/another-axiom-a2-cqxlff/A2/Content/Scripts/Cameras/Behaviors/types/keys.d.lua",
-		"C:/Program Files/Oculus/Software/Software/another-axiom-a2-cqxlff/A2/Content/Scripts/Cameras/Behaviors/types/replay.d.lua",
-		"C:/Program Files/Oculus/Software/Software/another-axiom-a2-cqxlff/A2/Content/Scripts/Cameras/Behaviors/types/spectator.d.lua",
-		"C:/Program Files/Oculus/Software/Software/another-axiom-a2-cqxlff/A2/Content/Scripts/Cameras/Behaviors/types/gui.d.lua",
-		"C:/Program Files/Oculus/Software/Software/another-axiom-a2-cqxlff/A2/Content/Scripts/Cameras/Behaviors/types/world.d.lua",
-		"C:/Program Files/Oculus/Software/Software/another-axiom-a2-cqxlff/A2/Content/Scripts/Cameras/Behaviors/types/debug.d.lua",
-		"C:/Program Files/Oculus/Software/Software/another-axiom-a2-cqxlff/A2/Content/Scripts/Cameras/Behaviors/types/settings.d.lua"
+		"C:/Program Files/Oculus/Software/Software/another-axiom-a2-cqxlff/A2/Content/Scripts/Cameras/Behaviors/types/v2/base.d.lua",
+		"C:/Program Files/Oculus/Software/Software/another-axiom-a2-cqxlff/A2/Content/Scripts/Cameras/Behaviors/types/v2/special.d.lua",
+		"C:/Program Files/Oculus/Software/Software/another-axiom-a2-cqxlff/A2/Content/Scripts/Cameras/Behaviors/types/v2/gui.d.lua",
+		"C:/Program Files/Oculus/Software/Software/another-axiom-a2-cqxlff/A2/Content/Scripts/Cameras/Behaviors/types/v2/keys.d.lua"
 	],
 	"luau-lsp.types.documentationFiles": [
-		"C:/Program Files/Oculus/Software/Software/another-axiom-a2-cqxlff/A2/Content/Scripts/Cameras/Behaviors/types/basic.json",
-		"C:/Program Files/Oculus/Software/Software/another-axiom-a2-cqxlff/A2/Content/Scripts/Cameras/Behaviors/types/keys.json",
-		"C:/Program Files/Oculus/Software/Software/another-axiom-a2-cqxlff/A2/Content/Scripts/Cameras/Behaviors/types/replay.json",
-		"C:/Program Files/Oculus/Software/Software/another-axiom-a2-cqxlff/A2/Content/Scripts/Cameras/Behaviors/types/spectator.json",
-		"C:/Program Files/Oculus/Software/Software/another-axiom-a2-cqxlff/A2/Content/Scripts/Cameras/Behaviors/types/gui.json",
-		"C:/Program Files/Oculus/Software/Software/another-axiom-a2-cqxlff/A2/Content/Scripts/Cameras/Behaviors/types/world.json",
-		"C:/Program Files/Oculus/Software/Software/another-axiom-a2-cqxlff/A2/Content/Scripts/Cameras/Behaviors/types/debug.json",
-		"C:/Program Files/Oculus/Software/Software/another-axiom-a2-cqxlff/A2/Content/Scripts/Cameras/Behaviors/types/settings.json"
+		"C:/Program Files/Oculus/Software/Software/another-axiom-a2-cqxlff/A2/Content/Scripts/Cameras/Behaviors/types/v2/base.json",
+		"C:/Program Files/Oculus/Software/Software/another-axiom-a2-cqxlff/A2/Content/Scripts/Cameras/Behaviors/types/v2/special.json",
+		"C:/Program Files/Oculus/Software/Software/another-axiom-a2-cqxlff/A2/Content/Scripts/Cameras/Behaviors/types/v2/gui.json",
+		"C:/Program Files/Oculus/Software/Software/another-axiom-a2-cqxlff/A2/Content/Scripts/Cameras/Behaviors/types/v2/keys.json"
 	],
 	"luau-lsp.sourcemap.enabled": false,
 	"luau-lsp.platform.type": "standard",
 	"editor.formatOnSave": true,
-	"[lua]":
-	{
+	"[lua]": {
 		"editor.defaultFormatter": "JohnnyMorganz.stylua"
 	},
-	"[luau]":
-	{
+	"[luau]": {
 		"editor.defaultFormatter": "JohnnyMorganz.stylua"
 	},
-	"[json]":
-	{
+	"[json]": {
 		"editor.defaultFormatter": "vscode.json-language-features"
 	},
 	"stylua.targetReleaseVersion": "latest"
