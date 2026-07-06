@@ -1,14 +1,15 @@
 {
-    "name": "anotheraxiom.example",
-    "displayName": "Example",
-    "version": "0.0.1",
-    "description": "Demonstration of the package format for spectaor camera scripts in Orion Drift",
-    "main": "main.luau",
-    "keywords": [
-        "example",
-        "testing"
-    ],
-    "author": "Another Axiom",
-    "defaultKeybind": "",
-    "url": "https://github.com/AA-Franz/OD_ExampleCameraScript.git"
+  "$schema": "https://raw.githubusercontent.com/AA-Franz/OD_SpectatorRegistry/refs/heads/main/src/package.schema.json",
+  "name": "anotheraxiom.example",
+  "displayName": "Example",
+  "version": "0.0.1",
+  "description": "Demonstration of the package format for spectaor camera scripts in Orion Drift",
+  "main": "main.luau",
+  "keywords": [
+    "example",
+    "testing"
+  ],
+  "author": "Another Axiom",
+  "defaultKeybind": "",
+  "url": "https://github.com/AA-Franz/OD_ExampleCameraScript.git"
 }
